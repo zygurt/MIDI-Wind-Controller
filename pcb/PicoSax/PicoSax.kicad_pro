@@ -190,7 +190,8 @@
         0.0,
         0.254,
         0.508,
-        0.762
+        0.762,
+        1.016
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -503,7 +504,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "SVG/",
+      "plot": "gbr/v0.2/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "PicoSax.stl",
