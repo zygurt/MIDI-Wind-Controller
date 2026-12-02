@@ -1,0 +1,6611 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b7013ec4-fa6b-46c1-ada0-a669b059edd8")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Connector:Conn_01x01_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x01_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PicoSax:+5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PicoSax:19-C47_RSGHBHC-5V01_2T"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D?"
+				(at 20.32 10.16 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "19-C47/RSGHBHC-5V01/2T"
+				(at 20.32 7.62 0)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "19-C47/RSGHBHC-5V01/2T_EVE"
+				(at 2.794 11.938 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+				(at 4.572 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "19-C47/RSGHBHC-5V01/2T"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "19-C47/RSGHBHC-5V01/2T_EVE 19-C47/RSGHBHC-5V01/2T_EVE-M 19-C47/RSGHBHC-5V01/2T_EVE-L"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "19-C47_RSGHBHC-5V01_2T_0_1"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 33.02 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -7.62) (xy 33.02 5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "19-C47_RSGHBHC-5V01_2T_1_1"
+				(pin output line
+					(at 0 0 0)
+					(length 7.62)
+					(name "DOut"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 40.64 0 180)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 -2.54 180)
+					(length 7.62)
+					(name "DIn"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PicoSax:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PicoSax:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PicoSax:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PicoSax:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 81.28 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30c7620c-9c07-45d6-b663-2486f260f073")
+	)
+	(junction
+		(at 81.28 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c2f67a8-6448-40ff-9e4e-51c7cf5a0039")
+	)
+	(junction
+		(at 87.63 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2ad1f3e-4739-4f11-8209-499775d39f02")
+	)
+	(junction
+		(at 222.25 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fefcc03a-d589-4a27-9090-1f43f5d7bb24")
+	)
+	(bus_entry
+		(at -83.82 -270.51)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "022ca822-e427-4273-a2c4-983896097833")
+	)
+	(wire
+		(pts
+			(xy 40.64 41.91) (xy 40.64 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00177c64-6c17-451a-ba50-15f2381d005f")
+	)
+	(wire
+		(pts
+			(xy 120.65 144.78) (xy 120.65 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "002c44fb-2b77-4167-8f0e-de0f6c03329b")
+	)
+	(wire
+		(pts
+			(xy 222.25 45.72) (xy 219.71 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03a6dbc2-bb9a-48cc-a22f-671aaa630e89")
+	)
+	(wire
+		(pts
+			(xy 40.64 115.57) (xy 81.28 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a575d66-1c38-4bd8-a9b6-a48ebb4697a4")
+	)
+	(wire
+		(pts
+			(xy 116.84 127) (xy 120.65 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b1a0516-3e84-4846-aa2a-e7a4930befe8")
+	)
+	(wire
+		(pts
+			(xy 161.29 95.25) (xy 161.29 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed93955-30e4-466b-a547-6a8b35fd22fa")
+	)
+	(wire
+		(pts
+			(xy 161.29 181.61) (xy 161.29 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1273a884-bcf0-4cd5-83a7-f6aa7ef1a3d1")
+	)
+	(wire
+		(pts
+			(xy 228.6 43.18) (xy 222.25 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19b993dd-4bc6-45c7-a2a1-58f3d82de193")
+	)
+	(wire
+		(pts
+			(xy 104.14 29.21) (xy 104.14 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b10ae70-b748-4343-8d7f-750c26db8a38")
+	)
+	(wire
+		(pts
+			(xy 118.11 167.64) (xy 120.65 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ba99aaf-ff92-40db-8ca1-7fe606654d38")
+	)
+	(wire
+		(pts
+			(xy 36.83 147.32) (xy 40.64 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ca4cbea-b6af-4cbc-b2c5-8b9fd8ce5af2")
+	)
+	(wire
+		(pts
+			(xy 81.28 156.21) (xy 81.28 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f0b06f3-15ff-4e0a-aeb9-a0d9b4ab6657")
+	)
+	(wire
+		(pts
+			(xy 36.83 86.36) (xy 40.64 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30d12b44-0f2b-49a2-be5d-dc1b767e8ed4")
+	)
+	(wire
+		(pts
+			(xy 120.65 104.14) (xy 120.65 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3267d718-7025-4c41-95f8-5a66b897304a")
+	)
+	(wire
+		(pts
+			(xy 120.65 115.57) (xy 161.29 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33cc77eb-f93d-43bb-9330-64446a3380eb")
+	)
+	(wire
+		(pts
+			(xy 116.84 86.36) (xy 120.65 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3be2c3c4-b3e1-4dce-b2d0-5ac94e392092")
+	)
+	(wire
+		(pts
+			(xy 40.64 135.89) (xy 81.28 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd12468-53f9-4963-8503-5d6cca8d40c3")
+	)
+	(wire
+		(pts
+			(xy 40.64 124.46) (xy 40.64 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41a90534-462b-4d06-8130-76a3cb6ef21e")
+	)
+	(wire
+		(pts
+			(xy 40.64 144.78) (xy 40.64 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49bd8c42-762a-4c0c-860d-a86ddddb6577")
+	)
+	(wire
+		(pts
+			(xy 120.65 156.21) (xy 161.29 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5668e0d4-4bdb-4372-aeca-f1b7b2a97ea4")
+	)
+	(wire
+		(pts
+			(xy 35.56 66.04) (xy 40.64 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af88465-aabd-492c-9695-6ef835e5251a")
+	)
+	(wire
+		(pts
+			(xy 116.84 106.68) (xy 120.65 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cdab3a8-efc4-4dbd-b7ac-4d2f81383e4e")
+	)
+	(wire
+		(pts
+			(xy 36.83 127) (xy 40.64 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61a81e10-276c-4b73-ba54-5b0d077ac6cf")
+	)
+	(wire
+		(pts
+			(xy 81.28 52.07) (xy 81.28 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "648dd50d-a97b-419d-a503-0a72e9a7841b")
+	)
+	(wire
+		(pts
+			(xy 120.65 124.46) (xy 120.65 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65e3a7d0-1041-4c6e-b637-2266257673f2")
+	)
+	(wire
+		(pts
+			(xy 40.64 52.07) (xy 81.28 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b84d675-b589-40b6-b3ae-f2994e7f73e1")
+	)
+	(wire
+		(pts
+			(xy 118.11 66.04) (xy 120.65 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c6773e9-2d9a-4a83-8fbf-044d02ba8a25")
+	)
+	(wire
+		(pts
+			(xy 222.25 43.18) (xy 219.71 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "764e8c46-93ea-4167-b7be-033fae3a7937")
+	)
+	(wire
+		(pts
+			(xy 120.65 165.1) (xy 120.65 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7967b6a7-5951-4c3f-b1ee-67c593ef1a42")
+	)
+	(wire
+		(pts
+			(xy 40.64 165.1) (xy 40.64 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bd03097-e427-4757-b122-84b1afb1e36e")
+	)
+	(wire
+		(pts
+			(xy 81.28 167.64) (xy 87.63 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "883da761-8f1f-428d-92ee-c9c011b88023")
+	)
+	(wire
+		(pts
+			(xy 40.64 29.21) (xy 104.14 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a779e08-d9d1-42d1-9b9d-3a26187ff886")
+	)
+	(wire
+		(pts
+			(xy 40.64 74.93) (xy 81.28 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b7cbf12-bb90-44c6-a7ce-5a5180eb453b")
+	)
+	(wire
+		(pts
+			(xy 36.83 167.64) (xy 40.64 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d71b776-6754-49c1-8691-f0d87d2de747")
+	)
+	(wire
+		(pts
+			(xy 118.11 147.32) (xy 120.65 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e530d8f-47d9-457a-8bda-750a072226f8")
+	)
+	(wire
+		(pts
+			(xy 161.29 135.89) (xy 161.29 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9da11ebe-47df-49a8-8c2a-a626615062a8")
+	)
+	(wire
+		(pts
+			(xy 40.64 104.14) (xy 40.64 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a74153d2-485e-4294-a08e-e9e37d75eb38")
+	)
+	(wire
+		(pts
+			(xy 120.65 54.61) (xy 161.29 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a99db9fe-6b7b-4997-875f-b259cbc35d7a")
+	)
+	(wire
+		(pts
+			(xy 87.63 167.64) (xy 95.25 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0b4d3b0-266e-4f91-a92c-81843a6eba49")
+	)
+	(wire
+		(pts
+			(xy 95.25 175.26) (xy 95.25 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b62e4d0b-074a-4b05-a2d7-0d996140640f")
+	)
+	(wire
+		(pts
+			(xy 116.84 44.45) (xy 120.65 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9c06566-e558-42a3-9bd2-87685f44779c")
+	)
+	(wire
+		(pts
+			(xy 81.28 115.57) (xy 81.28 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd2872ea-0fed-43a7-a34b-f9194836254d")
+	)
+	(wire
+		(pts
+			(xy 36.83 44.45) (xy 40.64 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c00b9c0f-eeeb-4c8b-a0ab-e4e322d635c6")
+	)
+	(wire
+		(pts
+			(xy 40.64 156.21) (xy 81.28 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9320515-4d40-46f6-b5a3-bef05b4aa572")
+	)
+	(wire
+		(pts
+			(xy 81.28 135.89) (xy 81.28 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc4df0d4-1c02-41ec-99fa-0e2123ab35ee")
+	)
+	(wire
+		(pts
+			(xy 36.83 106.68) (xy 40.64 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cebf41c1-7f27-4bd6-91fe-83c47adf804d")
+	)
+	(wire
+		(pts
+			(xy 120.65 83.82) (xy 120.65 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0ddd61e-a4fb-417d-ab61-a4c758512103")
+	)
+	(wire
+		(pts
+			(xy 104.14 181.61) (xy 161.29 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d13f1c2b-7350-4cbb-bc84-8fc486718211")
+	)
+	(wire
+		(pts
+			(xy 81.28 175.26) (xy 87.63 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d82300d4-244a-43be-8c4e-e1b05594abca")
+	)
+	(wire
+		(pts
+			(xy 161.29 156.21) (xy 161.29 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e117cef9-c35d-47e7-80f5-e873d0a99924")
+	)
+	(wire
+		(pts
+			(xy 120.65 135.89) (xy 161.29 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e21d22a7-4c76-485b-bed2-50431120a3fe")
+	)
+	(wire
+		(pts
+			(xy 120.65 95.25) (xy 161.29 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3a6efe9-e94c-4cdf-b655-d8c49c6eee2d")
+	)
+	(wire
+		(pts
+			(xy 95.25 186.69) (xy 83.82 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e466f7d7-a58f-48a5-9ad5-504313e32596")
+	)
+	(wire
+		(pts
+			(xy 81.28 93.98) (xy 81.28 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7ccff17-86f3-48cb-b67e-4ce3dd226e92")
+	)
+	(wire
+		(pts
+			(xy 161.29 54.61) (xy 161.29 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e88a8601-8d38-4799-97b3-ddc50146aa3b")
+	)
+	(wire
+		(pts
+			(xy 120.65 74.93) (xy 161.29 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9b4f6f8-5ebb-4724-8da4-cba20952fbcd")
+	)
+	(wire
+		(pts
+			(xy 40.64 93.98) (xy 81.28 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eebc5c18-b0ac-4eb4-b251-f8610dd59d9d")
+	)
+	(wire
+		(pts
+			(xy 40.64 63.5) (xy 40.64 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f174bf24-a0fa-4a29-b352-e3bb7b46d878")
+	)
+	(wire
+		(pts
+			(xy 161.29 115.57) (xy 161.29 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2609e4a-c0f2-4b9c-b4cb-d6bae384e57c")
+	)
+	(wire
+		(pts
+			(xy 120.65 63.5) (xy 120.65 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbdea6a2-c331-4a2a-9135-4f6b78a7b1bf")
+	)
+	(wire
+		(pts
+			(xy 40.64 83.82) (xy 40.64 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd688c60-492b-4158-99c3-1cfde27b452b")
+	)
+	(wire
+		(pts
+			(xy 161.29 74.93) (xy 161.29 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fef55abf-c741-46de-a4f5-8a8b43518202")
+	)
+	(wire
+		(pts
+			(xy 81.28 74.93) (xy 81.28 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff73f9e1-b997-4785-8317-96e613bd8b05")
+	)
+	(label "VLED"
+		(at 228.6 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "00a627f7-b009-4987-894c-f788e292c1a2")
+	)
+	(label "VLED"
+		(at 36.83 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0339910b-6c68-42e0-bda8-b413de9f3279")
+	)
+	(label "VLED"
+		(at 116.84 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0410a8a6-dbef-4013-a9b3-fdf6e6a6a339")
+	)
+	(label "VLED"
+		(at 118.11 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0ceaf7dc-b328-4482-9091-439dc81a7dd1")
+	)
+	(label "VLED"
+		(at 116.84 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "24cd255d-e09d-4ca5-9584-fe0819cd0dfa")
+	)
+	(label "LEDS"
+		(at 83.82 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e758713-751b-4869-909c-f4d715bc775a")
+	)
+	(label "VLED"
+		(at 118.11 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3392206f-8018-4b72-84f7-5e27c1344d49")
+	)
+	(label "VLED"
+		(at 118.11 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "439fa111-54c1-4261-9bb6-2c5c5f14f502")
+	)
+	(label "VLED"
+		(at 116.84 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "45552773-9432-4a1e-a47e-2033f366892e")
+	)
+	(label "VLED"
+		(at 36.83 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b3ceb28-9ffb-4c19-bc23-d7b4f972bb76")
+	)
+	(label "VLED"
+		(at 36.83 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "79a25704-9e14-4f1f-a459-b7ecb49b82d9")
+	)
+	(label "VLED"
+		(at 38.1 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89af8faf-ed97-46b2-8234-d2ab2602f94e")
+	)
+	(label "VLED"
+		(at 36.83 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92f2289c-548a-4a93-92c6-2f98674c61b6")
+	)
+	(label "VLED"
+		(at 35.56 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3112020-a7b3-4c58-b862-149202b0757e")
+	)
+	(label "VLED"
+		(at 36.83 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5aebd5c-59d2-404f-a2a6-c2781858a16d")
+	)
+	(label "VLED"
+		(at 116.84 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5556b31-c2e7-48eb-81bd-93395d46549a")
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 40.64 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0159045c-bfbc-4704-8c35-b1ad225f4f6a")
+		(property "Reference" "D7"
+			(at 60.96 31.75 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 60.96 34.29 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 43.434 29.972 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 45.212 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "26473b7d-b477-439b-a277-be77b7ec876f")
+		)
+		(pin "2"
+			(uuid "3b1d0360-4c86-4199-a8e2-582cdaa346de")
+		)
+		(pin "3"
+			(uuid "892cf8a5-5a81-41b0-867e-e9e3aaa2adda")
+		)
+		(pin "1"
+			(uuid "6ae65a43-ac18-41df-aa4a-bb19fca53b08")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 29.21 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0240ce87-7f01-4205-ac24-ee243d7cb985")
+		(property "Reference" "#PWR04"
+			(at 29.21 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f9ac4aa9-10a2-4bfe-9684-8208ab1dae0f")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 81.28 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02d6a445-9788-43d6-a8f3-43f1f5615f22")
+		(property "Reference" "#PWR08"
+			(at 87.63 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 41.9099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "caa63d9a-2ca5-4324-9680-db2e2908b2e2")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR059")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 114.3 147.32 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "038951ee-e667-4ff4-9742-217986cd3262")
+		(property "Reference" "C9"
+			(at 111.76 145.796 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 118.872 148.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 110.49 148.2852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 114.3 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 114.3 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fc52ef58-72e5-470e-8b38-8932862c3f34")
+		)
+		(pin "1"
+			(uuid "cf3f7b50-453a-4430-8cfd-2e42ab9f8176")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 40.64 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03d70982-03b4-4ba8-8eb4-7c10e6fc9685")
+		(property "Reference" "D3"
+			(at 60.96 114.3 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 60.96 116.84 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 43.434 112.522 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 45.212 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "00619b97-d6b5-469b-87f1-b4ea94288ce2")
+		)
+		(pin "2"
+			(uuid "1316b885-1136-4a03-9743-76d87caa83c2")
+		)
+		(pin "3"
+			(uuid "09dc8c33-8995-4a8a-815f-447ff5953dc5")
+		)
+		(pin "1"
+			(uuid "da156eac-8528-4672-b6e4-55bd4dd6596b")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 29.21 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0bb36be2-283b-459e-9d02-4fb2f9fab72f")
+		(property "Reference" "#PWR07"
+			(at 29.21 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "28a9dcd0-4fc7-4f16-9249-39ff1603d591")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 161.29 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0dc52725-531c-4016-9191-508bbac4e4c5")
+		(property "Reference" "#PWR024"
+			(at 167.64 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 63.4999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5d39da33-5175-4bd2-9a1e-8738613f746c")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 81.28 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e61e536-9e0b-4c7d-8498-87fb737233ce")
+		(property "Reference" "#PWR015"
+			(at 81.28 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 81.28 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "82c12b58-d869-4c95-8da6-786913aed90b")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 113.03 44.45 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1302150b-a9b1-4799-b5d4-8bf1b9889aeb")
+		(property "Reference" "C14"
+			(at 110.49 42.926 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 117.602 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 109.22 45.4152 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 113.03 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8a25c2bf-a04a-47fb-ad3e-12add9ef5ba8")
+		)
+		(pin "1"
+			(uuid "bd083bb3-4056-4b97-80a0-e07c8efb019e")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 29.21 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15b54858-dc36-4e3a-ade1-f623be005d22")
+		(property "Reference" "#PWR03"
+			(at 29.21 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fddde647-cd03-47a5-a2c1-5cfaac82c551")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 161.29 144.78 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1e1f41e6-9a1e-4ab0-aef0-9e0b399c042f")
+		(property "Reference" "#PWR028"
+			(at 167.64 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 144.7799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7ffea871-7c0d-484c-9e38-6c05a50b2c8b")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 114.3 66.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ed25016-8a8f-4618-81df-ea7236170519")
+		(property "Reference" "C13"
+			(at 111.76 64.516 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 118.872 67.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 110.49 67.0052 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 114.3 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 114.3 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f34d9fa5-45e8-4b66-8c62-f69c40bb03d4")
+		)
+		(pin "1"
+			(uuid "c578ef07-c7b2-4d52-8638-011394581448")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 120.65 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24ed4751-dc86-4d4e-91de-fbae56884fdb")
+		(property "Reference" "D8"
+			(at 140.97 154.94 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 140.97 157.48 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 123.444 153.162 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 125.222 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "8625f57c-f133-4f16-b22c-6193d3495149")
+		)
+		(pin "2"
+			(uuid "9e9035f6-f5fb-4ccd-b6dd-791db7615678")
+		)
+		(pin "3"
+			(uuid "32be06da-4c30-4153-b834-97cee3add649")
+		)
+		(pin "1"
+			(uuid "d92a1562-7837-4ae1-a830-ad0cb90941f1")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 120.65 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c335477-73ba-43d8-8d07-0217aa15144c")
+		(property "Reference" "D12"
+			(at 140.97 73.66 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 140.97 76.2 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 123.444 71.882 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 125.222 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "9c546b71-0f00-4ad8-930a-bd670e4cb489")
+		)
+		(pin "2"
+			(uuid "c4c84d47-cfb7-4d09-a0e7-05e8ccfff7c4")
+		)
+		(pin "3"
+			(uuid "da35d572-1ce1-4aa9-870d-0feab40b24e7")
+		)
+		(pin "1"
+			(uuid "55bf8dc4-a72d-4482-9fd8-668121f6b4b9")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 113.03 106.68 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2f572147-48ef-404e-ae1e-1f1c91f2c76e")
+		(property "Reference" "C11"
+			(at 110.49 105.156 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 117.602 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 109.22 107.6452 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 113.03 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7424fce3-4e50-4f36-9ffa-bc607d56218f")
+		)
+		(pin "1"
+			(uuid "b83dea53-3609-49ff-95c2-a033c449a841")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 161.29 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3116e2d9-0da2-4238-a91b-365178c5f6d8")
+		(property "Reference" "#PWR023"
+			(at 167.64 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 41.9099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "24cf987e-b5bf-4f45-8417-f0e4a841ee6b")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 78.74 186.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "34dfd40c-4dc4-41e2-9b66-d1c2e2a4bd7f")
+		(property "Reference" "J2"
+			(at 79.375 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 79.375 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_1x2mm"
+			(at 78.74 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 78.74 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 78.74 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "33f2a1b2-b7d0-41da-a5ec-a0b72e9170fe")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 109.22 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "36e1c7e1-f77d-49ac-9c6f-4a3367aab5c1")
+		(property "Reference" "#PWR017"
+			(at 109.22 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "89ea6818-df4d-417c-bed3-259c56e90f19")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 33.02 86.36 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "381e9515-d7d7-4d1a-952b-77ecb54425c2")
+		(property "Reference" "C5"
+			(at 30.48 84.836 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 37.592 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 29.21 87.3252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3b3726df-9828-4b7d-a9e1-334150d614e0")
+		)
+		(pin "1"
+			(uuid "a9ad6803-45e4-46ed-aa94-e52ede6c7231")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 109.22 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38c838ee-4273-4aea-af06-a3113d356d01")
+		(property "Reference" "#PWR019"
+			(at 109.22 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "305db7c6-1949-431d-9ce5-552fb0c0a661")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:Conn_01x02")
+		(at 214.63 45.72 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4313ba31-5abc-46c5-9ccc-eb7892fe6c46")
+		(property "Reference" "J1"
+			(at 212.09 45.7201 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 212.09 43.1801 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 214.63 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 214.63 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 214.63 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "63d42ce0-735a-4d1a-8d77-6817a6ac0166")
+		)
+		(pin "1"
+			(uuid "3a0a0a60-506e-46e1-bff6-70c08964cd74")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 27.94 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44dbd6ea-23de-4351-8cd1-a2df663067cd")
+		(property "Reference" "#PWR01"
+			(at 27.94 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 27.94 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 27.94 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cd442cc6-a658-45db-950c-3d87ba061982")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 33.02 106.68 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "514e4e7d-2617-4122-ab1c-6fca6ac7f4e9")
+		(property "Reference" "C4"
+			(at 30.48 105.156 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 37.592 107.95 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 29.21 107.6452 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fcd5ee10-4f8d-4a54-ab23-36d60ad5be6f")
+		)
+		(pin "1"
+			(uuid "c07e74dd-9227-4136-994d-9ccea224e388")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 40.64 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "589e8cf8-7c8a-4239-b5e0-63e523780eed")
+		(property "Reference" "D1"
+			(at 60.96 154.94 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 60.96 157.48 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 43.434 153.162 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 45.212 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "704b0f5f-3745-4f7b-a194-034a03301dd5")
+		)
+		(pin "2"
+			(uuid "324310b5-9be4-4630-a9e6-68ca903ce853")
+		)
+		(pin "3"
+			(uuid "4875c0f4-5f72-4f08-9a49-14ac0487ed39")
+		)
+		(pin "1"
+			(uuid "42629e54-fcf9-4308-b36b-1e7b3cb2f1e3")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 81.28 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "596bdced-e4fa-46e9-8534-e704c229a771")
+		(property "Reference" "#PWR011"
+			(at 87.63 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 104.1399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7aa60c1a-d904-49cd-a49c-8a46620ebb1b")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 40.64 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5e35cde5-0a83-4ed1-97a3-01979355b2a0")
+		(property "Reference" "D2"
+			(at 60.96 134.62 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 60.96 137.16 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 43.434 132.842 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 45.212 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "8b88d250-9e21-4b71-9bc6-3179440a50f5")
+		)
+		(pin "2"
+			(uuid "4d2ca1dc-e7d5-4b9b-9351-ab9d89f1b102")
+		)
+		(pin "3"
+			(uuid "09800848-e2c7-4433-ba94-39fa9618fe87")
+		)
+		(pin "1"
+			(uuid "0ad43623-6643-4fbb-abee-556fb2a43547")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 29.21 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6726aa7f-2678-4d35-be10-ead665dba39e")
+		(property "Reference" "#PWR02"
+			(at 29.21 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "45983921-ae92-4050-8f11-b5ee573ae0b3")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 113.03 127 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6a000d59-0da7-4dac-8768-99da1bb813b9")
+		(property "Reference" "C10"
+			(at 110.49 125.476 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 117.602 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 109.22 127.9652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 113.03 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "efe0114e-c93c-46c1-bb58-71509c76a7a6")
+		)
+		(pin "1"
+			(uuid "852da273-5543-48fc-8098-18e57dd149b6")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 120.65 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6cb793fa-b9ae-4076-8340-51d4d05d3ca4")
+		(property "Reference" "D11"
+			(at 140.97 93.98 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 140.97 96.52 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 123.444 92.202 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 125.222 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "2a956191-0c34-49ab-b6fc-811fc9607079")
+		)
+		(pin "2"
+			(uuid "cdd4e98a-ff9e-4821-85fc-e6662de52332")
+		)
+		(pin "3"
+			(uuid "f302013d-4828-4994-8068-e90eaa311918")
+		)
+		(pin "1"
+			(uuid "fff32d9f-6904-43dc-a3b0-058e88f3bce7")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 120.65 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73b923e4-1174-4ad3-bfa3-fd66d7816cfb")
+		(property "Reference" "D13"
+			(at 140.97 53.34 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 140.97 55.88 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 123.444 51.562 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 125.222 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "bbfa06be-3235-487d-abe3-974dc038c7a2")
+		)
+		(pin "2"
+			(uuid "38f85cc1-c9ca-47e1-96b4-4fb6649b0751")
+		)
+		(pin "3"
+			(uuid "a8a99278-6cae-49d7-8c4d-6f3e9e26accd")
+		)
+		(pin "1"
+			(uuid "428fd788-3b80-4184-a5e2-0582aab4161f")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 33.02 167.64 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74a84a28-a82f-4f59-9d1d-9e980852881f")
+		(property "Reference" "C1"
+			(at 30.48 166.116 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 36.83 170.688 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 29.21 168.6052 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "370cbae9-d664-407e-bd07-2454bbf384ed")
+		)
+		(pin "1"
+			(uuid "bcac5585-1236-469b-b471-68a0c7460684")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 40.64 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74b0a22c-7d18-4da2-8bc1-0c4fd65559d8")
+		(property "Reference" "D5"
+			(at 60.96 73.66 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 60.96 76.2 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 43.434 71.882 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 45.212 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "d1d2cbee-f256-4777-95e3-43a755eb1966")
+		)
+		(pin "2"
+			(uuid "6a46d9e4-927c-4ecc-9b51-c350efc5c9ee")
+		)
+		(pin "3"
+			(uuid "c88757cb-1eb5-4f08-a06e-eb2bba89c0f3")
+		)
+		(pin "1"
+			(uuid "ef48d079-3772-4bb1-8bab-ce9c7c4a4d85")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 29.21 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76816404-46ef-4c3d-88eb-6a3fc812d8c4")
+		(property "Reference" "#PWR05"
+			(at 29.21 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1834cfce-b7cd-41cb-b6b9-7c8499f03835")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 40.64 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76e18094-d0fd-427f-8b4e-976075f516ee")
+		(property "Reference" "D6"
+			(at 60.96 53.34 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 60.96 55.88 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 43.434 51.562 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 45.212 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "ff41181b-9c3c-44ae-970a-726a3f23fb47")
+		)
+		(pin "2"
+			(uuid "1630b546-f7f0-47d9-b07c-ba89721f4898")
+		)
+		(pin "3"
+			(uuid "0d6e5ac3-be52-4c46-8ed6-32001ef72805")
+		)
+		(pin "1"
+			(uuid "137085d2-2d4e-4ef6-b275-b0c5ca96f7fa")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 33.02 127 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7a2b272b-58fb-4f6a-a0bc-e93196816ac7")
+		(property "Reference" "C3"
+			(at 30.48 125.476 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 37.592 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 29.21 127.9652 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cc9053c1-6969-43ee-9c9c-3199b42a9d02")
+		)
+		(pin "1"
+			(uuid "3ee4f8a0-843e-40da-a13f-ac76f09e3747")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 109.22 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7bf056ae-9a61-44b4-bf2a-bdcdf09218b7")
+		(property "Reference" "#PWR016"
+			(at 109.22 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ca198ed0-2ddc-4acb-bfa2-444d63484048")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 113.03 86.36 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "80bfc4ab-4cdb-4e69-924f-29c3587d34d3")
+		(property "Reference" "C12"
+			(at 110.49 84.836 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 117.602 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 109.22 87.3252 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 113.03 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5b81ef9f-b444-44b7-9424-66e84daba8d1")
+		)
+		(pin "1"
+			(uuid "8821ea01-20ad-4f7e-acff-3f1a3a670e5c")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 40.64 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "82d15ecd-29dc-4c3e-8c54-f8ebf83e301d")
+		(property "Reference" "D4"
+			(at 60.96 93.98 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 60.96 96.52 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 43.434 92.202 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 45.212 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "48e6dc0b-6787-45de-b91d-da2697de50a2")
+		)
+		(pin "2"
+			(uuid "d096c200-19a5-4b94-adf6-1b3fcacf6c49")
+		)
+		(pin "3"
+			(uuid "77fc6fe7-6f4f-47db-9c88-079563a035ff")
+		)
+		(pin "1"
+			(uuid "f756daf3-111f-4067-adf8-2a0e94ebf3f5")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 114.3 167.64 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8606230c-0a6b-43a5-a53f-9b8c3e5462b4")
+		(property "Reference" "C8"
+			(at 111.76 166.116 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 118.872 168.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 110.49 168.6052 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 114.3 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 114.3 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6a273020-f8ca-4e2e-ac1d-84f1e11812d5")
+		)
+		(pin "1"
+			(uuid "c9431e97-3d9b-48a9-beb5-93fee6ef29b9")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 33.02 147.32 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "874bc771-570c-4299-987d-5ef95877a622")
+		(property "Reference" "C2"
+			(at 30.48 145.796 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 37.592 148.59 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 29.21 148.2852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "78074b3a-4f9f-48f8-9920-45ba1301c360")
+		)
+		(pin "1"
+			(uuid "e43baa5f-af58-4c58-8da6-4bdf64e08f47")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:+5V")
+		(at 222.25 43.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8789fde2-424a-40c7-b64b-325650474303")
+		(property "Reference" "#PWR031"
+			(at 222.25 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 222.25 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 222.25 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 222.25 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c2aa233d-08b0-43eb-87cf-4b3d0dd38c44")
+		)
+		(instances
+			(project "PicoLEDs"
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 81.28 144.78 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8c3e3bde-bd7e-470c-af43-673cca9e8243")
+		(property "Reference" "#PWR013"
+			(at 87.63 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 144.7799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "34511602-20e3-48b3-87e5-5d8fd60a8f40")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 120.65 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "95d88d44-87ed-40be-9279-ce68e4c700fd")
+		(property "Reference" "D14"
+			(at 140.97 31.75 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 140.97 34.29 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 123.444 29.972 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 125.222 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "88aa7c5b-4147-49ca-8bed-a2489911d593")
+		)
+		(pin "2"
+			(uuid "0ea2b47c-9f5a-47fe-b192-139f125cc90a")
+		)
+		(pin "3"
+			(uuid "8bca48ce-2fed-4373-a2fe-ecc3e7ee8587")
+		)
+		(pin "1"
+			(uuid "66c73edb-d2a7-406a-9093-0a3455ee3e2c")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 81.28 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b437f2d-43c5-4b50-b2e3-7d6b81fc35e5")
+		(property "Reference" "#PWR09"
+			(at 87.63 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 63.4999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9732092a-3da2-4cff-9830-49734c000d0f")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 110.49 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a015856d-5c79-48ca-943a-88a91211616d")
+		(property "Reference" "#PWR021"
+			(at 110.49 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 110.49 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d9b1539e-d0d3-4a92-8b92-dc2de84983ae")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 81.28 83.82 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a126eeaa-4764-4b42-9958-58118aac4bd4")
+		(property "Reference" "#PWR010"
+			(at 87.63 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 83.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "74f5656a-2f16-46be-88e4-2db1464ce391")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 81.28 124.46 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6a16cba-6099-401d-97d0-4278e1cbde39")
+		(property "Reference" "#PWR012"
+			(at 87.63 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 124.4599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a4527115-2ee5-49af-8252-5f935cc5c8d3")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 87.63 171.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "abf68836-bd9b-464a-ac0b-d14e58acbaed")
+		(property "Reference" "C0"
+			(at 85.852 169.418 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 90.424 173.736 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 88.5952 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 87.63 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 87.63 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "77c89e96-7fd2-4e13-8ef6-e6bbf060c9a7")
+		)
+		(pin "1"
+			(uuid "a9d5fd81-a95a-4f95-83fc-18f40e3de366")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C0")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 33.02 44.45 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ad28a1f1-2d84-4d80-9c5e-1cb632020477")
+		(property "Reference" "C7"
+			(at 30.48 42.926 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 37.592 45.72 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 29.21 45.4152 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 33.02 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 33.02 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ccdfaf95-9f9f-43c8-95bc-47b6378eedc1")
+		)
+		(pin "1"
+			(uuid "e84ff49e-854b-48e9-9065-c2a340b7f1d1")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 161.29 165.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b09a7d0f-0edf-41cd-9701-476a62901ff2")
+		(property "Reference" "#PWR029"
+			(at 167.64 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 165.0999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "88a7e560-6d8c-45df-8389-f09d909f98ad")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 120.65 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1b112f9-a3cb-452e-97f3-c4037982e3b6")
+		(property "Reference" "D10"
+			(at 140.97 114.3 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 140.97 116.84 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 123.444 112.522 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 125.222 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "428cd74b-9aa1-4d1e-be29-515b7e18db08")
+		)
+		(pin "2"
+			(uuid "fc9536bf-e37a-4d9c-bf35-ef56c0bb1048")
+		)
+		(pin "3"
+			(uuid "6a6b345d-cb77-4a8b-8889-8295873bd04d")
+		)
+		(pin "1"
+			(uuid "14cff734-8332-4011-9b01-082273b6e13b")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 29.21 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b771dde7-1cf1-482b-a00e-bf33c7936ec5")
+		(property "Reference" "#PWR06"
+			(at 29.21 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "46d36a25-0903-44e7-a179-8e52f098df45")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 110.49 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b7bc1342-c3a4-49ac-a115-cf305d6dd8f4")
+		(property "Reference" "#PWR022"
+			(at 110.49 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 110.49 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9913da49-cf0f-45d2-b445-8a4f92abe044")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 161.29 124.46 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c286b6a8-b0dc-47ab-a1a2-6d334ed39945")
+		(property "Reference" "#PWR027"
+			(at 167.64 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 124.4599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "49091d41-acaa-49a4-a883-aea9f870244d")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 115.57 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c69530f0-3418-425c-96d7-9db138c48e63")
+		(property "Reference" "J3"
+			(at 116.205 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 116.205 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_1x2mm"
+			(at 115.57 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 115.57 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 115.57 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4628cb39-d60e-4b49-84c1-81c10570c4d0")
+		)
+		(instances
+			(project "PicoLEDs"
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:C")
+		(at 31.75 66.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cbe47e82-bed1-4144-8660-e6da9e257386")
+		(property "Reference" "C6"
+			(at 29.21 64.516 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 36.322 67.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 27.94 67.0052 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 31.75 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 31.75 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c6aba615-8c6e-4627-9703-31c53930596a")
+		)
+		(pin "1"
+			(uuid "6f900033-6865-4f6a-ac8a-595df470a8d2")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 161.29 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ccef24e6-c90c-427a-82a6-0408ddd22824")
+		(property "Reference" "#PWR026"
+			(at 167.64 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 104.1399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "857b883e-a504-4c64-b15c-65e87a436f4e")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:R")
+		(at 81.28 171.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ce0abafd-032e-4e3f-b642-67f75b567e7e")
+		(property "Reference" "R1"
+			(at 76.2 169.672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 76.2 171.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 79.502 171.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 81.28 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "745eed68-f85c-4aaf-b8be-1fc70bfe7e73")
+		)
+		(pin "1"
+			(uuid "f7d57aa2-d737-43e3-8b76-065eb28abeb1")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 161.29 83.82 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6fa2d26-340d-48b9-8b62-e1d32ec39db3")
+		(property "Reference" "#PWR025"
+			(at 167.64 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 83.8199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.29 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0c4b6299-982f-4a7d-a5a4-0da2b821efc0")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 109.22 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e6d1c0d0-d15a-45ce-a0a5-229a6620540c")
+		(property "Reference" "#PWR018"
+			(at 109.22 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 109.22 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f6e60103-ac84-42f8-a656-776677251ddc")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 110.49 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e8115934-3cbc-4aae-ba0c-85958a860108")
+		(property "Reference" "#PWR020"
+			(at 110.49 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 110.49 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 110.49 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "841e30af-6582-4a55-9b40-2f9ea92291a0")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:19-C47_RSGHBHC-5V01_2T")
+		(at 120.65 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edffb146-7a1b-49a0-853c-5fd6ad96d3fb")
+		(property "Reference" "D9"
+			(at 140.97 134.62 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "19-C47/RSGHBHC-5V01/2T"
+			(at 140.97 137.16 0)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "PicoSax:19-C47_RSGHBHC-5V01-2T"
+			(at 123.444 132.842 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "19-C47/RSGHBHC-5V01/2T"
+			(at 125.222 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "52358cb7-c90b-45c1-b83f-2583d86ecc9a")
+		)
+		(pin "2"
+			(uuid "9f37112a-993c-4071-85bb-c1fd028351c2")
+		)
+		(pin "3"
+			(uuid "5f4157fd-2843-47f8-9f22-4117d5eaceb3")
+		)
+		(pin "1"
+			(uuid "72ac2ce3-abf7-4b21-b6c7-11188798e047")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 81.28 165.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f524b1fb-3f80-4b90-ae35-cbfe7ce7b72b")
+		(property "Reference" "#PWR014"
+			(at 87.63 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 165.0999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 81.28 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d5d68257-95ed-4dd0-9a53-57bf7fb7d26c")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+			(project ""
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:R")
+		(at 95.25 171.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f6cf86ed-bf2c-4538-a0ae-550e63a70059")
+		(property "Reference" "R2"
+			(at 96.52 169.672 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 96.774 172.212 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 93.472 171.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 95.25 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 95.25 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9f6c03f1-aa5a-4764-8d36-046968013c60")
+		)
+		(pin "1"
+			(uuid "fbd1bac5-afb0-4f99-bdbc-a3c9011a63ff")
+		)
+		(instances
+			(project ""
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+			(project "PicoSax"
+				(path "/ef0a1a94-772b-4785-b748-662adf24a5cd"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PicoSax:GND")
+		(at 222.25 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f8057098-63f0-4aa1-815a-6869b3fc6fe8")
+		(property "Reference" "#PWR032"
+			(at 222.25 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 222.25 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 222.25 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 222.25 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a5563dee-f54e-47c5-b9a0-c1e36ab20cf8")
+		)
+		(instances
+			(project "PicoLEDs"
+				(path "/b7013ec4-fa6b-46c1-ada0-a669b059edd8"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
