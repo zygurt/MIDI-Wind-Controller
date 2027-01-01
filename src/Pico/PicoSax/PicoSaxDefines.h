@@ -44,7 +44,8 @@
 #define VERBOSE 0
 #define BREATH_GPIO 26
 
-#define breath_threshold 20 //Breath on/off threshold
+#define breath_on_threshold 25 //Breath on/off threshold
+#define breath_off_threshold 20 //Breath on/off threshold
 #define breath_scale 0.5 //Breath scaling factor
 #define breath_array_len 8
 #define NEW_NOTE_TIMER 30000 //uS
@@ -74,7 +75,7 @@ uint8_t breath_raw_midi = 0;
 int prev_breath = 0;
 uint8_t prev_CC = 0;
 uint8_t current_CC = 0;
-int8_t octave_transpose = 1;
-int8_t octave_move = 0;
+//int8_t octave_transpose = 0;
+int8_t octave_move = 1;
 uint8_t semitone_transpose = 0;
 bool menu = 0;

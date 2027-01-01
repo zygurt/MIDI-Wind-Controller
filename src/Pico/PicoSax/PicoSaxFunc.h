@@ -128,7 +128,7 @@ uint16_t readButtons(void){
                 if(VERBOSE){
                     printf("Bb Transpose\n");
                 }
-                octave_transpose = 0;
+                //octave_transpose = 0;
                 semitone_transpose = -2;
                 //note_midi = 128;  //Shouldn't have changed or need changing
                 while (gpio_get(15)); // Hold while button is pressed
@@ -138,7 +138,7 @@ uint16_t readButtons(void){
                 if(VERBOSE){
                     printf("C Transpose\n");
                 }
-                octave_transpose = 0;
+                //octave_transpose = 0;
                 semitone_transpose = 0;
                 //note_midi = 128;  //Shouldn't have changed or need changing
                 while (gpio_get(21)); // Hold while button is pressed
@@ -148,7 +148,7 @@ uint16_t readButtons(void){
                 if(VERBOSE){
                     printf("Eb Transpose\n");
                 }
-                octave_transpose = 0;
+                //octave_transpose = 0;
                 semitone_transpose = 3;
                 //note_midi = 128;  //Shouldn't have changed or need changing
                 while (gpio_get(20)); // Hold while button is pressed

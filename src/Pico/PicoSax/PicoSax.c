@@ -90,7 +90,7 @@ int main()
 
         //Note Logic
         // This used to be multiple individual section.  Reformat to be branching.
-        if (breath_filt < breath_threshold ){
+        if (breath_filt < breath_off_threshold ){
           //Turning Note Off
           if ( note_on == 1){
             note_on = 0;
@@ -105,7 +105,8 @@ int main()
             //retrigger_flag = 0;
           }
             
-        }else{
+        }
+        if (breath_filt > breath_on_threshold ){
           //Breath is above the threshold
           gpio_put(PICO_DEFAULT_LED_PIN, 1);
           if(note_midi >= 0 && note_midi < 128){
@@ -163,7 +164,7 @@ int main()
                 tud_midi_n_stream_write(0, 0, msg, 3);
                 
                 //does there need to be a delay?
-                sleep_ms(1);
+                sleep_ms(3);
 
                 //turn off old note
                 msg[0] = 0x80;                    // Note Off - Channel 1
