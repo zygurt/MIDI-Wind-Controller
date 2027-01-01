@@ -8,13 +8,13 @@ PicoSax is the most recent iteration of the project, and is being designed to be
 ## A brief overview of the repo
 Folders should be logically named in most cases.  However, here's an overview
 - 3D designs contains dxf and svg files.
-* V2 Basic design was done in Fusion 360 and then exported.
-* PicoSax 3D design is done using FreeCAD.
+  - V2 Basic design was done in Fusion 360 and then exported.
+  - PicoSax 3D design is done using FreeCAD.
 - Datasheets contains datasheets.
 - pcb contains the KiCAD documents for the PicoSax, and an additional LED testing board (PicoLEDs).
 - research contains information related to exploring specific problems.  False triggering of valid button combinations between notes is the current challenge, so I looked into the time to trill between notes, to set a minimum wait time before the next note is sent.  The challenge is in balancing between rapid trill fingering, and missing notes because the key combination hasn't settled yet.  This is a different problem to single key debouncing.
 - src contains source code for all of the project iterations.
-  * PicoSax is the most up to date version of the firmware.
+  - PicoSax is the most up to date version of the firmware.
 
 ## Known issues
 Most of these issues have been 'fixed' in PicoSax v0.2.  PCBs have been ordered, but not assembled, so not yet tested.
@@ -28,7 +28,7 @@ Most of these issues have been 'fixed' in PicoSax v0.2.  PCBs have been ordered,
 Updates are occasionally posted on [Instagram](https://www.instagram.com/zygurt/)
 
 ## Current prototype status:
-![Prototype 2](https://raw.githubusercontent.com/zygurt/MIDI-Wind-Controller/main/images/PicoSaxV0.1.png)
+![PicoSaxV0.1](https://github.com/zygurt/MIDI-Wind-Controller/blob/main/images/PicoSaxV0.1.jpg)
 
 ## Legacy information
 Videos about the initial prototype can be found on [Youtube](https://www.youtube.com/watch?v=xT4aQg9pAro&list=PLZOH4oUjroN9ol0y3P3p1gkSgcQwLBbCZ)
